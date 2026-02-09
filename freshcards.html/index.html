@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frenchcard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+    <div class="Header" >
+        <div class="bg bg-light d-flex justify-content-between " >
+            <h4>Super Value Deals - Save more with coupons </h4>
+            <div>
+                <button class="btn  dropdown-toggle" data-bs-toggle="dropdown">Language</button>
+                <ul class="dropdown-menu" id="dropdownMenuButton1">
+                    <li class="dropdown-item">English</li>
+                    <li class="dropdown-item">Tamil</li>
+                    <li class="dropdown-item">Hindhi</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="Logo d-flex" style="margin-left: 200px; padding: 10px;" >
+            <img src="./freshcart-logo.svg" alt="">
+            <form>
+                <input type="text" placeholder="search for product" style="margin-left: 100px;">
+                <input type="text" placeholder="Location" style="margin-left: 100px;"> <i class='bx  bx-user'></i>
+
+
+            </form>
+        </div>
+        <div class="dropdown d-flex align-content-around gap-3" style="margin: 20px;">
+            <div>
+                <button class="btn btn-success dropdown-toggle" data-bs-toggle="dropdown"> All
+                    Departments</button>
+                <ul class="dropdown-menu" id="dropdownMenuButton1">
+                    <li class="dropdown-item">Dairy,Bread & Eggs</li>
+                    <li class="dropdown-item">Snacks & Munchs</li>
+                    <li class="dropdown-item">Fruit & Vegitables</li>
+                    <li class="dropdown-item">Cold Drink & Juices</li>
+                </ul>
+            </div>
+            <div class="d-flex align-items-center">
+                <div class="dropdown" id="Home">
+                    <button class="btn dropdown-toggle" data-bs-toggle="dropdown">Home</button>
+                    <!-- <span class="btn dropdown-toggle" data-bs-taggle="dropdown" id="Home">Home</span> -->
+                    <!-- <div > -->
+                    <ul class="dropdown-menu">
+                        <li class="dropdown-item">Home1</li>
+                        <li class="dropdown-item">Home2</li>
+                        <li class="dropdown-item">Home3</li>
+                        <li class="dropdown-item">Home4</li>
+                        <li class="dropdown-item">Home5</li>
+                    </ul>
+                    <!-- </div> -->
+
+                </div>
+            </div>
+            <div class="d-flex align-items-center">
+                <button class="btn dropdown-toggle" data-bs-toggle="dropdown">Shop Grid</button>
+
+                <ul class="dropdown-menu">
+                    <li class="dropdown-item">Shop grid</li>
+                    <li class="dropdown-item">Shop grid</li>
+                    <li class="dropdown-item">Shop grid</li>
+                    <li class="dropdown-item">Shop grid</li>
+                    <li class="dropdown-item">Shop grid</li>
+                    <li class="dropdown-item">Shop grid</li>
+                    <li class="dropdown-item">Shop grid</li>
+                </ul>
+            </div>
+            <div class="dropdown d-flex align-items-center">
+                <button class="btn dropdown-toggle" data-bs-toggle="dropdown">Store</button>
+                <ul class="dropdown-menu">
+                    <li class="dropdown-item">Store</li>
+                    <li class="dropdown-item">Store</li>
+                    <li class="dropdown-item">Store</li>
+                    <li class="dropdown-item">Store</li>
+                    <li class="dropdown-item">Store</li>
+                    <li class="dropdown-item">Store</li>
+                    <li class="dropdown-item">Store</li>
+                </ul>
+            </div>
+            <div class="dropdown align-items-center">
+                <button class="btn dropdown-toggle" data-bs-toggle="dropdown">Mega menu</button>
+                <ul class="dropdown-menu">
+                    <li class="dropdown-item">Mega menu</li>
+                    <li class="dropdown-item">Mega menu</li>
+                    <li class="dropdown-item">Mega menu</li>
+                    <li class="dropdown-item">Mega menu</li>
+                    <li class="dropdown-item">Mega menu</li>
+
+                </ul>
+            </div>
+            <div class="dropdown align-items-center">
+                <span class="btn dropdown-toggle" data-bs-toggle="dropdown">Pages</span>
+                <ul class="dropdown-menu">
+                    <li class="dropdown-item">Pages</li>
+                    <li class="dropdown-item">Pages</li>
+                    <li class="dropdown-item">Pages</li>
+                    <li class="dropdown-item">Pages</li>
+                    <li class="dropdown-item">Pages</li>
+
+                </ul>
+            </div>
+            <div class="dropdown align-items-center">
+                <button class="btn dropdown-toggle" data-bs-toggle="dropdown">Account</button>
+                <ul class="dropdown-menu">
+                    <li class="dropdown-item">Account</li>
+                    <li class="dropdown-item">Account</li>
+                    <li class="dropdown-item">Account</li>
+                    <li class="dropdown-item">Account</li>
+                    <li class="dropdown-item">Account</li>
+
+                </ul>
+            </div>
+            <div class="dropdown align-items-center">
+                <button class="btn dropdown-toggle" data-bs-toggle="dropdown">Dashboard Doc</button>
+                <ul class="dropdown-menu">
+                    <li class="dropdown-item">Dashboard Doc</li>
+                    <li class="dropdown-item">Dashboard Doc</li>
+                    <li class="dropdown-item">Dashboard Doc</li>
+                    <li class="dropdown-item">Dashboard Doc</li>
+                    <li class="dropdown-item">Dashboard Doc</li>
+
+                </ul>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div class="carousel slide" data-ride="carousel">
+        <div class="carousel-inner ">
+            <div class="carousel-item active" data-bs-taggle=" carousel">
+
+                <img src="./slide-1.jpg" alt="" style="width:100%; margin-left:10px; border-radius: 20px;">
+            </div>
+            <div class="card-img-overlay" style="margin-left: 10px; padding: 90px; ">
+                <p>
+                <h1>Opening Sale Discount 50% <br> Super market for Fresh <br> Grocery</h1>
+
+                <h5 class="text-secondary">Introduced a new model for online grocery <br>shopping and convenient home delivery.</h5>
+
+                </p>
+                <a href="#" class="btn btn-dark">Show Now &#8594;</a>
+
+            </div>
+            <div class="carousel-item active" data-bs-taggle=" carousel">
+                <!-- <img src="./slider-2.jpg" alt="" > -->
+
+            </div>
+
+        </div>
+    </div>
+    </div>
+    <!-- Featured Categories -->
+
+    <div>
+        <h2 class="text" style="margin: 15px;">Featured Categories</h2>
+    </div>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-2">
+                <div class="card">
+                    <img src="./category-bakery-biscuits.jpg" width="100%" height="150px" alt="">
+
+                    <center>
+                        <p class="card-footer"> bakery biscuits</p>
+                    </center>
+                </div>
+
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <div class="card-body"> <img src="./category-cleaning-essentials.jpg" alt="">
+                    </div>
+                    <p class="card-footer">cleaning essentials</p>
+
+                </div>
+
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <div class="card-body">
+                        <img src="./category-chicken-meat-fish.jpg" alt="">
+                    </div>
+
+                    <p class="card-footer">chicken & fish</p>
+                </div>
+
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <div class="card-body">
+                        <img src="./category-pet-care.jpg" alt="">
+                    </div>
+
+                    <p class="card-footer">Pet Care</p>
+                </div>
+
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <div class="card-body">
+                        <img src="./category-atta-rice-dal.jpg" alt="">
+                    </div>
+
+                    <p class="card-footer">Atta rice</p>
+                </div>
+
+            </div>
+            <div class="col-lg-2">
+                <div class="card">
+                    <div class="card-body">
+                        <img src="./category-dairy-bread-eggs.jpg" alt="">
+                    </div>
+
+                    <p class="card-footer">Dairy</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- <banner> -->
+    <div class="container" style="margin: 100px;">
+        <div class="row">
+            <div class="col">
+                <div class="card border-0">
+                    <img src="./grocery-banner.png" alt="" style="width: 30rem;">
+                    <div class="card-img-overlay">
+                        <h4 class="card-text">Fruits & Vegetables <br>Get Upto 30% Off</h4>
+                        <a href="#" class="btn btn-dark">Some one</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="col">
+                <div class="card border-0">
+                    <img src="./grocery-banner-2.jpg" alt="" style="width: 30rem;">
+                    <div class="card-img-overlay">
+                        <h4 class="card-text">Freshly Baked Buns <br>Get Upto 25% Off</h4>
+                        <a href="#" class="btn btn-dark">Some one</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Popular -->
+    <div>
+        <h2 class="tex" style="margin: 40px;">Popular Products</h2>
+    </div>
+    <div class="contaner">
+        <div class="row">
+            <div class="col-lg-3">
+                <div class="card">
+                    <img src="./product-img-1.jpg" alt="" style=" width:10rem ;">
+                    <div class="card-body">
+                        <p class="card-body">Snack & Munchies Haldiram's Sev Bhujia</p>
+                        <div class="card-footer d-flex justify-content-between">
+                            <h5 class="card-img">&#9733;&#9733;&#9733;&#9733;&#9733;4.5(149) $18 $24</h5>
+                            <a href="#" class="btn btn-success">+Add</a>
+                        </div>
+                    </div>
+
+
+                </div>
+
+            </div>
+            <div class="col-lg-3">
+                <div class="card">
+                    <img src="./product-img-2.jpg" alt="" style=" width:10rem ;">
+                    <div class="card-body">
+                        <p class="card-body">Bakery & Biscuits NutriChoice Digestive</p>
+                        <div class="card-footer d-flex justify-content-between">
+                            <h5 class="card-text">&#9733;&#9733;&#9733;&#9733;&#9733;4.5 (25)$24</h5>
+                            <a href="#" class="btn btn-success">+Add</a>
+                        </div>
+                    </div>
+
+
+                </div>
+
+            </div>
+            <div class="col-lg-3">
+                <div class="card">
+                    <img src="./product-img-3.jpg" alt="" style=" width:10rem ;">
+                    <p class="card-body">Bakery & Biscuits Cadbury 5 Star Chocolate</p>
+                    <div class="card-footer d-flex justify-content-between">
+                        <h5 class="card-text">&#9733;&#9733;&#9733;&#9733;&#9733; 3.5 (456) $3 $5</h5>
+                        <a href="#" class="btn btn-success">+Add</a>
+                    </div>
+
+                </div>
+
+            </div>
+            <div class="col-lg-3">
+                <div class="card">
+                    <img src="./product-img-4.jpg" alt="" style=" width:10rem ;">
+                    <p class="card-body">Snack & Munchies Onion Flavour Potato</p>
+                    <div class="card-footer d-flex justify-content-between">
+                        <h5 class="card-text">&#9733;&#9733;&#9733;&#9733;&#9733;4.5 (25) $24</h5>
+                        <a href="#" class="btn btn-success">+Add</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+            <!-- <div class="col">
+                                <div class="card">
+                                    <img src="./product-img-5.jpg" alt="" style=" width:10rem;">
+                                    <p class="card-body">Instant Food Salted Instant Popcorn</p>
+                                    <div class="card-footer d-flex justify-content-between">
+                                        <h5 class="card-text">&#9733;&#9733;&#9733;&#9733;&#9733;4.5 (39) $13 $18</h5>
+                                    <a href="#" class="btn btn-success">+Add</a>
+                                    </div>
+                                    
+                                </div>
+                                </div>
+                            </div>
+                    </div> -->
+            <div class="container">
+                <div class="row">
+                    <div class="col">
+                        <div class="card">
+                            <img src="./product-img-6.jpg" alt="">
+                            <p class="card-body">Dairy, Bread & Eggs <br>Blueberry Greek Yogurt</p>
+                            <div class="card-footer d-flex justify-content-between">
+                                <h5 class="card-text">&#9733;&#9733;&#9733;&#9733;&#9733;4.5 (189) $18 $24</h5>
+                                <a href="#" class="btn btn-success">+Add</a>
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img src="./product-img-7.jpg" alt="">
+                            <p class="card-body">Dairy, Bread & Eggs <br>Britannia Cheese Slices</p>
+                            <div class="card-footer d-flex justify-content-between">
+                                <h5 class="card-text">&#9733;&#9733;&#9733;&#9733;&#9733;5 (345) $24</h5>
+                                <a href="#" class="btn btn-success">+Add</a>
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img src="./product-img-8.jpg" alt="">
+                            <p class="card-body">Instant Food <br>Kellogg's Original Cereals</p>
+                            <div class="card-footer d-flex justify-content-between">
+                                <h5 class="card-text"> &#9733;&#9733;&#9733;&#9733;&#9733;4.(90)$32</h5>
+                                <a href="#" class="btn btn-success">+Add</a>
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <div class="col">
+                        <div class="card">
+                            <img src="./product-img-9.jpg" alt="">
+                            <p class="card-body">Snack & Munchies <br>Slurrp Millet Chocolate</p>
+                            <div class="card-footer d-flex justify-content-between">
+                                <h5 class="card-text">&#9733;&#9733;&#9733;&#9733;&#9733;4.5(67)</h5>
+                                <a href="#" class="btn btn-success">+Add</a>
+                            </div>
+
+                        </div>
+
+                    </div>
+                    <!-- <div class="col">
+                                <div class="card">
+                                    <img src="./product-img-10.jpg" alt="">
+                                    <p class="card-text">Dairy, Bread & Eggs <br>Amul Butter - 500 g</p>
+                                    <h5 class="card-text"> &#9733;&#9733;&#9733;&#9733;&#9733;3.5 (89)</h5>
+                                    <a href="#" class="btn btn-success">+Add</a>
+                                </div>
+
+                            </div> -->
+                </div>
+            </div>
+
+        </div>
+        <!-- Daily Best Sells -->
+        <div class="title">
+            <h2 class="Daily" style="margin: 40px;">Daily Best Sells</h2>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="card">
+                        <img src="./banner-deal.jpg" alt="" style="width: 300px;">
+                        <div class="card-img-overlay">
+                            <h3 class="card-text text-light">100% Organic <br> Coffee Beans. <br>Get the best deal
+                                before <br>close.</h3>
+                            <a href="#" class=" btn btn-success bg bg-dark">Show now &#8594;</a>
+
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <div class="col">
+                    <div class="card">
+                        <img src="./product-img-11.jpg" alt="">
+                        <p class="card-body">Tea, Coffee & Drinks <br>Roast Ground Coffee</p>
+                        <div class="card-footer d-flex justify-content-between">
+                            <h5 class="card-text">$13 <span> &#9733;&#9733;&#9733;&#9733;&#9733;</span></h5>
+                            <a href="#" class="btn btn-success">+Add to cart</a>
+                        </div>
+
+                    </div>
+
+
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <img src="./product-img-12.jpg" alt="">
+                        <p class="card-body">Fruits & Vegetables <br>Crushed Tomatoes</p>
+                        <div class="card-footer d-flex justify-content-between">
+                            <h5 class="card-text"> $13<span> &#9733;&#9733;&#9733;&#9733;&#9733;</span></h5>
+                            <a href="#" class="btn btn-success">+Add to cart</a>
+                        </div>
+
+
+                    </div>
+
+                </div>
+                <div class="col">
+                    <div class="card">
+                        <img src="./product-img-13.jpg" alt="">
+                        <p class="card-body">Fruits & Vegetables <br>Golden Pineapple</p>
+                        <div class="card-footer d-flex justify-content-between">
+                            <h5 class="card-text">$13 <span> &#9733;&#9733;&#9733;&#9733;&#9733;</span></h5>
+                            <a href="#" class="btn btn-success">+Add to cart</a>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+        <!-- logo > -->
+        <div class="container" style="margin: 5rem;">
+            <div class="row">
+                <div class="col">
+                    <div class="card d-flex border-0">
+                        <img src="./clock.svg" alt="" style="width: 2rem;">
+                        <h5 class="card-body">10 minute grocery now</h5>
+                        <!-- <div class="card-footer"> -->
+                        <p class="card-text">Get your order delivered to your doorstep at the earliest from FreshCart
+                            pickup stores near you.</p>
+
+                        <!-- </div> -->
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card border-0">
+                        <img src="./gift.svg" alt="" style="width: 2rem;">
+                        <h5 class="card-body">Best Prices & Offers</h5>
+                        <p class="card-text">Cheaper prices than your local supermarket, great cashback offers to top it
+                            off. Get best pricess & offers.</p>
+                    </div>
+
+                </div>
+                <div class="col">
+                    <div class="card border-0">
+                        <img src="./package.svg" alt="" style="width: 2rem;">
+                        <h5 class="card-body">Wide Assortment</h5>
+                        <p class="card-text">Choose from 5000+ products across food, personal care, household, bakery,
+                            veg and non-veg & other categories.</p>
+                    </div>
+
+                </div>
+                <div class="col">
+                    <div class="card border-0">
+                        <img src="./refresh-cw.svg" alt="" style="width: 2rem;">
+                        <h5 class="card-body">Easy Returns</h5>
+                        <p class="card-text">Not satisfied with a product? Return it at the doorstep & get a refund
+                            within hours. No questions asked policy .</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+        <!-- last Pages -->
+
+        <div class=" justify-content-between" style="margin: 50px;">
+            <div class="row">
+                <div class="col">
+                    <h5>Categories</h5>
+                    <div class="text-secondary">
+                        <ul class="Catagories">Vegetables & Fruits</ul>
+                        <ul class="Catagories"> Breakfast & instant food</ul>
+                        <ul class="Catagories"> Bakery & Biscuits</ul>
+                        <ul class="Catagories">Atta, rice & dal</ul>
+                        <ul class="Catagories">Sauces & spreads</ul>
+                        <ul class="Catagories">Organic & gourmet</ul>
+                        <ul class="Catagories">Baby care</ul>
+                        <ul class="Catagories">Cleaning essentials</ul>
+                        <ul class="Catagories">Personal care</li>
+                    </div>
+
+                </div>
+                <div class="col">
+                    <h5>-----------</h5>
+                    <div class="text-secondary">
+                        <ul class="pap">Dairy, bread & eggs</ul>
+                        <ul class="pap">Cold drinks & juices</ul>
+                        <ul class="pap">Tea, coffee & drinks</ul>
+                        <ul class="pap">Masala, oil & more</ul>
+                        <ul class="pap">Chicken, meat & fish</ul>
+                        <ul class="pap">Paan corner</ul>
+                        <ul class="pap">Pharma & wellness</ul>
+                        <ul class="pap">Home & office</ul>
+                        <ul class="pap">Pet care</ul>
+                    </div>
+
+                </div>
+                <div class="col">
+                    <h5>Get to know us</h5>
+                    <div class="text-secondary">
+                        <ul class="pap">Company</ul>
+                        <ul class="pap">About</ul>
+                        <ul class="pap">Blog</ul>
+                        <ul class="pap">Help Center</ul>
+                        <ul class="pap">Our Value</ul>
+
+                    </div>
+
+                </div>
+                <div class="col">
+                    <h5>For Consumers</h5>
+                    <div class="text-secondary">
+                        <ul class="pap">Payments</ul>
+                        <ul class="pap">Shipping</ul>
+                        <ul class="pap">Product Returns</ul>
+                        <ul class="pap">FAQ</ul>
+                        <ul class="pap">Shop Checkout</ul>
+
+                    </div>
+
+                </div>
+                <div class="col">
+                    <h5>Become a Shopper</h5>
+                    <div class="text-secondary">
+                        <ul class="pap">Shopper Opportunities</ul>
+                        <ul class="pap">Become a Shopper</ul>
+                        <ul class="pap">Earnings</ul>
+                        <ul class="pap">Ideas & Guides</ul>
+                        <ul class="pap">New Retailers</ul>
+
+                    </div>
+
+                </div>
+                <div class="col">
+                    <h5>Freshcart programs</h5>
+                    <div class="text-secondary">
+                        <ul class="pap">Freshcart programs</ul>
+                        <ul class="pap">Gift Cards</ul>
+                        <ul class="pap">Promos & Coupons</ul>
+                        <ul class="pap">Freshcart Ads</ul>
+                        <ul class="pap">Careers</ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <hr>
+        <div class="Payment d-flex justify-content-between">
+            <div class="ment">
+                <h5>Payment Partners
+                    <span>
+                        <img src="./amazonpay.svg" alt=""></span>
+                    <span>
+                        <img src="./american-express.svg" alt=""></span>
+                    <span>
+                        <img src="data:image/svg+xml;charset=utf-8;base64,PHN2ZyB3aWR0aD0iMjkiIGhlaWdodD0iMjgiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzI1OThfNjIyNSkiPjxwYXRoIGQ9Ik0yOC4wODcgMTMuOTk5YzAgNC42MjItMy43NDUgOC40LTguNDI2IDguNC00LjYzNyAwLTguNDI3LTMuNzc4LTguNDI3LTguNCAwLTQuNjIzIDMuNzQ1LTguNCA4LjM4Mi04LjQgNC43MjYgMCA4LjQ3MSAzLjc3NyA4LjQ3MSA4LjR6IiBmaWxsPSIjRkZCNjAwIi8+PHBhdGggZD0iTTE5LjY2IDUuNTk5YzQuNjM3IDAgOC40MjcgMy43NzcgOC40MjcgOC40IDAgNC42MjItMy43NDUgOC40LTguNDI2IDguNC00LjYzNyAwLTguNDI3LTMuNzc4LTguNDI3LTguNCIgZmlsbD0iI0Y3OTgxRCIvPjxwYXRoIGQ9Ik0xOS42NiA1LjU5OWM0LjYzNyAwIDguNDI3IDMuNzc3IDguNDI3IDguNCAwIDQuNjIyLTMuNzQ2IDguNC04LjQyNyA4LjQiIGZpbGw9IiNGRjg1MDAiLz48cGF0aCBkPSJNOC4zMzcgNS41OTlDMy43NDUgNS42NDMgMCA5LjM3NiAwIDEzLjk5OWMwIDQuNjIyIDMuNzQ1IDguNCA4LjQyNiA4LjQgMi4xODUgMCA0LjE0Ny0uODQ1IDUuNjYyLTIuMTc4LjMxMy0uMjY3LjU4LS41NzguODQ4LS44ODloLTEuNzRhMTAuMjUgMTAuMjUgMCAwMS0uNjIzLS44NDVoMi45ODdhNS43IDUuNyAwIDAwLjQ5LS44ODhoLTMuOTY4YTUuMjggNS4yOCAwIDAxLS4zNTctLjg5aDQuNjM3Yy4yNjgtLjg0NC40NDYtMS43MzMuNDQ2LTIuNjY2IDAtLjYyMi0uMDktMS4yLS4xNzgtMS43NzhoLTUuMTcyYy4wNDUtLjMxLjEzNC0uNTc4LjIyMy0uODg5aDQuNjM3YTUuMjg4IDUuMjg4IDAgMDAtLjM1Ny0uODg4aC0zLjkyM2MuMTMzLS4zMTIuMzEyLS41NzguNDktLjg5aDIuOTg3YTQuMjMgNC4yMyAwIDAwLS42NjktLjg4OGgtMS42NWMuMjY4LS4zMTEuNTM2LS41NzguODQ4LS44NDUtMS40NzEtMS4zNzctMy40NzgtMi4xNzctNS42NjItMi4xNzcgMC0uMDkgMC0uMDktLjA0NS0uMDl6IiBmaWxsPSIjRkY1MDUwIi8+PHBhdGggZD0iTTAgMTRjMCA0LjYyMSAzLjc0NSA4LjQgOC40MjYgOC40IDIuMTg1IDAgNC4xNDctLjg0NSA1LjY2Mi0yLjE3OS4zMTMtLjI2Ni41OC0uNTc4Ljg0OC0uODg5aC0xLjc0YTEwLjIzMyAxMC4yMzMgMCAwMS0uNjIzLS44NDRoMi45ODdjLjE3OC0uMjY3LjM1Ni0uNTc4LjQ5LS44ODloLTMuOTY4YTUuMjg4IDUuMjg4IDAgMDEtLjM1Ny0uODg5aDQuNjM3Yy4yNjgtLjg0NC40NDYtMS43MzMuNDQ2LTIuNjY3IDAtLjYyMi0uMDktMS4yLS4xNzgtMS43NzdoLTUuMTcyYy4wNDUtLjMxMS4xMzQtLjU3OC4yMjMtLjg5aDQuNjM3YTUuMjg4IDUuMjg4IDAgMDAtLjM1Ny0uODg4aC0zLjkyM2MuMTMzLS4zMTEuMzEyLS41NzguNDktLjg4OWgyLjk4N2E0LjIzIDQuMjMgMCAwMC0uNjY5LS44ODloLTEuNjVhNy42OCA3LjY4IDAgMDEuODQ4LS44NDRjLTEuNDcxLTEuMzc4LTMuNDc4LTIuMTc4LTUuNjYyLTIuMTc4aC0uMDQ1IiBmaWxsPSIjRTUyODM2Ii8+PHBhdGggZD0iTTguNDI3IDIyLjRjMi4xODQgMCA0LjE0Ni0uODQ1IDUuNjYyLTIuMTc4LjMxMi0uMjY3LjU4LS41NzguODQ3LS44ODloLTEuNzM5YTEwLjI1MiAxMC4yNTIgMCAwMS0uNjI0LS44NDRoMi45ODdhNS42NCA1LjY0IDAgMDAuNDktLjg5aC0zLjk2N2E1LjI4OCA1LjI4OCAwIDAxLS4zNTctLjg4OGg0LjYzN2MuMjY3LS44NDUuNDQ1LTEuNzMzLjQ0NS0yLjY2NyAwLS42MjItLjA4OS0xLjItLjE3OC0xLjc3OGgtNS4xN2MuMDQ0LS4zMS4xMzMtLjU3Ny4yMjItLjg4OWg0LjYzN2E1LjI4OCA1LjI4OCAwIDAwLS4zNTctLjg4OGgtMy45MjNjLjEzNC0uMzEyLjMxMi0uNTc4LjQ5LS44OWgyLjk4OGE0LjIyNiA0LjIyNiAwIDAwLS42Ny0uODg4aC0xLjY0OWE3LjY4IDcuNjggMCAwMS44NDctLjg0NWMtMS40Ny0xLjM3Ny0zLjQ0NC0yLjI1NS01LjYyOC0yLjI1NUg4LjM3IiBmaWxsPSIjQ0IyMDI2Ii8+PHBhdGggZD0iTTExLjQxNCAxNi4xMzNsLjEzNC0uNzU1Yy0uMDQ1IDAtLjEzNC4wNDQtLjIyMy4wNDQtLjMxMiAwLS4zNTctLjE3OC0uMzEyLS4yNjdsLjI2Ny0xLjU1NWguNDlsLjEzNC0uODQ1aC0uNDQ1bC4wODktLjUzM2gtLjg5MnMtLjUzNSAyLjkzNC0uNTM1IDMuMjljMCAuNTMyLjMxMi43NTUuNzEzLjc1NS4yNjggMCAuNDktLjA5LjU4LS4xMzR6bS4zMTMtMS40MjNjMCAxLjI0NS44NDcgMS41NTYgMS41NiAxLjU1Ni42NjkgMCAuOTM2LS4xMzMuOTM2LS4xMzNsLjE3OS0uODQ0cy0uNDkuMjIyLS45MzcuMjIyYy0uOTggMC0uODAyLS43MTEtLjgwMi0uNzExaDEuODI4cy4xMzMtLjU3OC4xMzMtLjhjMC0uNTc4LS4zMTItMS4yOS0xLjI5Mi0xLjI5LS45MzctLjA4OC0xLjYwNS44OS0xLjYwNSAyem0xLjU2LTEuMjg4Yy40OSAwIC40MDEuNTc4LjQwMS42MjJoLS45OGMwLS4wNDQuMDg5LS42MjIuNTc5LS42MjJ6bTUuNjYxIDIuNzFsLjE3OC0uOTc3cy0uNDQ1LjIyMi0uNzU3LjIyMmMtLjYyNSAwLS44OTItLjQ4OS0uODkyLTEuMDIyIDAtMS4wNjcuNTM1LTEuNjQ1IDEuMTYtMS42NDUuNDQ1IDAgLjgwMi4yNjcuODAyLjI2N2wuMTMzLS45MzRzLS41MzUtLjIyMi0xLjAyNS0uMjIyYy0xLjAyNiAwLTIuMDUuODktMi4wNSAyLjU3OCAwIDEuMTExLjUzNCAxLjg2NyAxLjYwNCAxLjg2Ny4zNTcgMCAuODQ3LS4xMzQuODQ3LS4xMzR6TTYuNTEgMTIuNjIxYy0uNjI0IDAtMS4wNy4xNzgtMS4wNy4xNzhsLS4xMzMuNzU1cy40MDEtLjE3Ny45OC0uMTc3Yy4zMTMgMCAuNTguMDQ0LjU4LjMxIDAgLjE3OS0uMDQ0LjIyMy0uMDQ0LjIyM0g2LjQyYy0uNzU4IDAtMS42MDUuMzExLTEuNjA1IDEuMzMzIDAgLjguNTM1Ljk3OC44NDguOTc4LjYyNCAwIC44OTEtLjQuOTM2LS40bC0uMDQ1LjM1NmguODAzbC4zNTYtMi40NDVjMC0xLjA2Ni0uODkxLTEuMTEtMS4yMDMtMS4xMXptLjE3OSAyYzAgLjEzMy0uMDkuODQ1LS42MjQuODQ1LS4yNjggMC0uMzU3LS4yMjMtLjM1Ny0uMzU2IDAtLjIyMi4xMzQtLjUzMy44MDMtLjUzM2EuNzAzLjcwMyAwIDAwLjE3OC4wNDR6bTEuODcxIDEuNjAxYy4yMjMgMCAxLjMzOC4wNDQgMS4zMzgtMS4xNTYgMC0xLjExMS0xLjA3LS44ODktMS4wNy0xLjMzMyAwLS4yMjMuMTc4LS4zMTEuNDktLjMxMS4xMzQgMCAuNjI1LjA0NC42MjUuMDQ0bC4xMzMtLjhzLS4zMTItLjA4OS0uODQ3LS4wODljLS42NjggMC0xLjMzNy4yNjctMS4zMzcgMS4xNTYgMCAxLjAyMiAxLjExNC45MzMgMS4xMTQgMS4zMzMgMCAuMjY3LS4zMTIuMzExLS41MzUuMzExLS40IDAtLjgwMi0uMTMzLS44MDItLjEzM2wtLjEzNC44Yy4wNDUuMDg5LjI2OC4xNzggMS4wMjYuMTc4em0xNy43OS00LjMxMmwtLjE3OCAxLjJzLS4zNTctLjQ0NC0uODQ4LS40NDRjLS44MDIgMC0xLjUxNS45NzgtMS41MTUgMi4xMzMgMCAuNzEyLjM1NiAxLjQ2NyAxLjExNCAxLjQ2Ny41MzUgMCAuODQ3LS4zNTUuODQ3LS4zNTVsLS4wNDQuMzFoLjg5MWwuNjctNC4yNjYtLjkzNy0uMDQ0em0tLjQwMSAyLjM1NmMwIC40OS0uMjIzIDEuMTExLS43MTQgMS4xMTEtLjMxMiAwLS40OS0uMjY2LS40OS0uNzEgMC0uNzEyLjMxMi0xLjE1Ni43MTMtMS4xNTYuMzEyIDAgLjQ5LjIyMi40OS43NTV6TTEuNjUgMTYuMTc3bC41MzUtMy4yLjA4OSAzLjJoLjYyNGwxLjE2LTMuMi0uNDkxIDMuMmguOTM2bC43MTQtNC4yNjZIMy43NDVsLS44OTEgMi42MjItLjA0NS0yLjYyMkgxLjUxNmwtLjcxMyA0LjI2NmguODQ3em0xMy44MjEgMGMuMjY4LTEuNDY3LjMxMi0yLjY2Ny45MzYtMi40NDUuMDktLjU3OC4yMjMtLjguMzEyLTEuMDIyaC0uMTc4Yy0uNDAxIDAtLjcxMy41MzMtLjcxMy41MzNsLjA4OS0uNDg5aC0uODQ3bC0uNTggMy40NjdoLjk4MXYtLjA0NHptNS41MjgtMy41NTZjLS42MjQgMC0xLjA3LjE3OC0xLjA3LjE3OGwtLjEzNC43NTVzLjQwMS0uMTc3Ljk4LS4xNzdjLjMxMyAwIC41OC4wNDQuNTguMzEgMCAuMTc5LS4wNDQuMjIzLS4wNDQuMjIzaC0uNDAxYy0uNzU4IDAtMS42MDUuMzExLTEuNjA1IDEuMzMzIDAgLjguNTM1Ljk3OC44NDcuOTc4LjYyNCAwIC44OTEtLjQuOTM2LS40bC0uMDQ1LjM1NmguODAzbC4zNTctMi40NDVjLjA0NC0xLjA2Ni0uODkyLTEuMTEtMS4yMDQtMS4xMXptLjIyMyAyYzAgLjEzMy0uMDkuODQ1LS42MjQuODQ1LS4yNjggMC0uMzU3LS4yMjMtLjM1Ny0uMzU2IDAtLjIyMi4xMzQtLjUzMy44MDItLjUzMy4xMzQuMDQ0LjEzNC4wNDQuMTc5LjA0NHptMS43MzkgMS41NTZjLjI2OC0xLjQ2Ny4zMTItMi42NjcuOTM3LTIuNDQ1LjA4OS0uNTc4LjIyMy0uOC4zMTItMS4wMjJoLS4xNzljLS40IDAtLjcxMy41MzMtLjcxMy41MzNsLjA5LS40ODloLS44NDhsLS41OCAzLjQ2N2guOTgxdi0uMDQ0eiIgZmlsbD0iI2ZmZiIvPjxwYXRoIGQ9Ik0xMC4wMzEgMTUuNTExYzAgLjUzMy4zMTIuNzU2LjcxNC43NTYuMzEyIDAgLjU4LS4wOS42NjgtLjEzNGwuMTM0LS43NTVjLS4wNDUgMC0uMTM0LjA0NC0uMjIzLjA0NC0uMzEyIDAtLjM1Ny0uMTc4LS4zMTItLjI2N2wuMjY4LTEuNTU1aC40OWwuMTM0LS44NDVoLS40NDZsLjA5LS41MzNtLjYyNCAyLjQ4OGMwIDEuMjQ1LjQwMSAxLjU1NiAxLjExNCAxLjU1Ni42NyAwIC45MzctLjEzMy45MzctLjEzM2wuMTc4LS44NDRzLS40OS4yMjItLjkzNi4yMjJjLS45ODEgMC0uODAzLS43MTEtLjgwMy0uNzExaDEuODI4cy4xMzQtLjU3OC4xMzQtLjhjMC0uNTc4LS4zMTItMS4yOS0xLjI5My0xLjI5LS45MzYtLjA4OC0xLjE2Ljg5LTEuMTYgMnptMS4xMTQtMS4yODhjLjQ5IDAgLjU4LjU3OC41OC42MjJoLTEuMTZjMC0uMDQ0LjA5LS42MjIuNTgtLjYyMnptNS42NjQgMi43MWwuMTc4LS45NzdzLS40NDYuMjIyLS43NTguMjIyYy0uNjI0IDAtLjg5Mi0uNDg5LS44OTItMS4wMjIgMC0xLjA2Ny41MzUtMS42NDUgMS4xNi0xLjY0NS40NDUgMCAuODAyLjI2Ny44MDIuMjY3bC4xMzQtLjkzNHMtLjUzNS0uMjIyLTEuMDI2LS4yMjJjLTEuMDI1IDAtMS42MDUuODktMS42MDUgMi41NzggMCAxLjExMS4wOSAxLjg2NyAxLjE2IDEuODY3LjM1NiAwIC44NDctLjEzNC44NDctLjEzNHpNNS4zMDcgMTMuNTk5cy40MDEtLjE3OC45OC0uMTc4Yy4zMTMgMCAuNTguMDQ1LjU4LjMxMSAwIC4xNzgtLjA0NC4yMjItLjA0NC4yMjJINi40MmMtLjc1OCAwLTEuNjA1LjMxMS0xLjYwNSAxLjMzNCAwIC44LjUzNS45NzcuODQ4Ljk3Ny42MjQgMCAuODkxLS40LjkzNi0uNGwtLjA0NS4zNTZoLjgwM2wuMzU2LTIuNDQ0YzAtMS4wMjMtLjg5MS0xLjA2Ny0xLjI0OC0xLjA2N2wtMS4xNi44ODl6bTEuODI4IDEuMDIyYzAgLjEzMy0uNTM1Ljg0NS0xLjA3Ljg0NS0uMjY4IDAtLjM1Ny0uMjIzLS4zNTctLjM1NiAwLS4yMjIuMTM0LS41MzMuODAzLS41MzMuMTMzLjA0NC42MjQuMDQ0LjYyNC4wNDR6bS40NDUgMS41MTJzLjI2OC4wODkgMS4wMjUuMDg5Yy4yMjMgMCAxLjMzOC4wNDQgMS4zMzgtMS4xNTYgMC0xLjExMS0xLjA3LS44ODktMS4wNy0xLjMzMyAwLS4yMjMuMTc4LS4zMTEuNDktLjMxMS4xMzQgMCAuNjI1LjA0NC42MjUuMDQ0bC4xMzMtLjhzLS4zMTItLjA4OS0uODQ3LS4wODljLS42NjggMC0uODkxLjI2Ny0uODkxIDEuMTU2IDAgMS4wMjIuNjY4LjkzMy42NjggMS4zMzMgMCAuMjY3LS4zMTIuMzExLS41MzUuMzExTTI2LjE3IDEzLjExcy0uMzU2LS40NDUtLjg0Ny0uNDQ1Yy0uODAyIDAtMS4wNy45NzgtMS4wNyAyLjEzNCAwIC43MS0uMDg5IDEuNDY2LjY2OSAxLjQ2Ni41MzUgMCAuODQ3LS4zNTUuODQ3LS4zNTVsLS4wNDQuMzFoLjg5MWwuNjY5LTQuMjY2LTEuMTE1IDEuMTU2em0tLjA0NCAxLjE1NWMwIC40OS0uNDAyIDEuMTExLS44OTIgMS4xMTEtLjMxMiAwLS40OS0uMjY2LS40OS0uNzEgMC0uNzEyLjMxMi0xLjE1Ni43MTMtMS4xNTYuMzEyIDAgLjY2OS4yMjIuNjY5Ljc1NXpNMS42NSAxNi4xNzdsLjUzNS0zLjIuMDg5IDMuMmguNjI0bDEuMTYtMy4yLS40OTEgMy4yaC45MzZsLjcxNC00LjI2Nkg0LjEwMmwtMS4yNDggMi42MjItLjA0NS0yLjYyMmgtLjQ5TC44MDMgMTYuMTc3aC44NDd6bTEyLjg4NSAwaC45MzZjLjI2OC0xLjQ2Ny4zMTMtMi42NjcuOTM3LTIuNDQ1LjA4OS0uNTc4LjIyMy0uOC4zMTItMS4wMjJoLS4xNzljLS40IDAtLjcxMy41MzMtLjcxMy41MzNsLjA5LS40ODltMy44NzcuODQ1cy40MDEtLjE3OC45OC0uMTc4Yy4zMTMgMCAuNTguMDQ1LjU4LjMxMSAwIC4xNzgtLjA0NC4yMjItLjA0NC4yMjJoLS40MDFjLS43NTggMC0xLjYwNS4zMTEtMS42MDUgMS4zMzQgMCAuOC41MzUuOTc3Ljg0Ny45NzcuNjI0IDAgLjg5MS0uNC45MzYtLjRsLS4wNDUuMzU2aC44MDNsLjM1Ny0yLjQ0NGMwLTEuMDIzLS44OTItMS4wNjctMS4yNDktMS4wNjdsLTEuMTU5Ljg4OXptMS44MjggMS4wMjJjMCAuMTMzLS41MzUuODQ1LTEuMDcuODQ1LS4yNjggMC0uMzU3LS4yMjMtLjM1Ny0uMzU2IDAtLjIyMi4xMzQtLjUzMy44MDMtLjUzMy4xNzguMDQ0LjYyNC4wNDQuNjI0LjA0NHptLjQgMS41NTZoLjkzN2MuMjY3LTEuNDY3LjMxMi0yLjY2Ny45MzYtMi40NDUuMDktLjU3OC4yMjMtLjguMzEyLTEuMDIyaC0uMTc4Yy0uNDAyIDAtLjcxNC41MzMtLjcxNC41MzNsLjA5LS40ODkiIGZpbGw9IiNEQ0U1RTUiLz48L2c+PGRlZnM+PGNsaXBQYXRoIGlkPSJjbGlwMF8yNTk4XzYyMjUiPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0wIDBoMjguMDg4djI4SDB6Ii8+PC9jbGlwUGF0aD48L2RlZnM+PC9zdmc+"
+                            alt="">
+                    </span>
+                    <span>
+                        <img src="./paypal.svg" alt="">
+                    </span>
+                    <span>
+                        <img src="./visa.svg" alt="">
+                    </span>
+                </h5>
+
+            </div>
+            <div>
+                <p>Get deliveries with FreshCart
+                    <span>
+                        <img src="./appstore-btn.svg" alt="" style="width: 7rem;">
+                    </span>
+                    <span>
+                        <img src="./googleplay-btn.svg" alt="" style="width: 7rem;">
+                    </span>
+                </p>
+
+            </div>
+        </div>
+        <hr>
+        <div class="Box d-flex justify-content-between">
+            <div>
+                <p class="text-secondary">© 2022 - 2025 FreshCart eCommerce HTML Template. All rights reserved. Powered
+                    by <br>Codescandy.</p>
+            </div>
+            <div>
+                <p class="text-secondary">Follow us on
+                    <span>
+                        <img src="./amazonpay.svg" alt="">
+                    </span>
+                    <span>
+                        <img src="./visa.svg" alt="">
+                    </span>
+                    <span>
+                        <img src="./visa.svg" alt="">
+                    </span>
+                </p>
+            </div>
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+
+</body>
+
+</html>
